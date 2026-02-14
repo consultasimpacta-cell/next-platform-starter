@@ -6,7 +6,8 @@ export const metadata = {
     title: {
         template: '%s | Netlify',
         default: 'Netlify Starter'
-    }
+    },
+    manifest: '/manifest.webmanifest'
 };
 
 export default function RootLayout({ children }) {
